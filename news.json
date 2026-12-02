@@ -2,6 +2,20 @@
   "schemaVersion": 1,
   "news": [
     {
+      "id": "e4328e6f-9719-4c3c-bf26-fa023aae8bbe",
+      "type": "news",
+      "title": "estamos listos",
+      "content": "les presentamos con orgullo la primera vercion de nuestro launcher",
+      "media": [
+        {
+          "type": "image",
+          "url": "https://raw.githubusercontent.com/negraso/manajer-laucher/main/news-media/e4328e6f-9719-4c3c-bf26-fa023aae8bbe-17d45f51346beb38.png",
+          "fit": "cover"
+        }
+      ],
+      "createdAt": "2026-12-02T17:24:33.264Z"
+    },
+    {
       "id": "d33ea8f1-0cd2-4985-b60a-9e54ee613b50",
       "type": "news",
       "title": "estamos tan cerca",
